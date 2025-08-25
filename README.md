@@ -32,10 +32,12 @@ go run example/main.go
 
 如此即可灵活配置端口，无需改动其它文件。
 
-## prompt
+## KIMI prompt
 
 ```
 根据 https://github.com/comfyanonymous/ComfyUI/blob/master/server.py 生成一套 Golang 的 sdk 开发包
 ```
+
+https://www.kimi.com/share/d2m1mqs7fff8bkjn5el0
 
 
