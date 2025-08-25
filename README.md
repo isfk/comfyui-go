@@ -35,7 +35,7 @@ go run example/main.go
 ## prompt
 
 ```
-根据 https://github.com/comfyanonymous/ComfyUI/blob/master/server.py ComfyUI/server.py at master · comfyanonymous/ComfyUI ComfyUI/server.py at master · comfyanonymous/ComfyUI  生成一套 Golang 的 sdk 开发包
+根据 https://github.com/comfyanonymous/ComfyUI/blob/master/server.py 生成一套 Golang 的 sdk 开发包
 ```
 
 
